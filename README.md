@@ -347,7 +347,7 @@ redis.NewClient(&redis.Options{
 		})
 ```
 **Note:** When UnstableResp3 mode is enabled, it's necessary to use RawResult() and RawVal() to retrieve a raw data.
-          Since, raw response is the only option for unstable search commands Val() and Result() calls wouldn't have any affect on them:
+          Since, raw response is the only option for unstable search commands Val() and Result() calls wouldn't have any effect on them:
 
 ```go
 res1, err := client.FTSearchWithArgs(ctx, "txt", "foo bar", &redis.FTSearchOptions{}).RawResult()
